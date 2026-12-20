@@ -1,0 +1,48 @@
+SWE311 Lab Exercise 1.1 — verification evidence
+Date: 2026-12-20
+Node: v24.22.1   npm: 10.9.4
+
+$ npm install express lodash mysql2
+added 75 packages
+
+$ npm ls --depth=0
+swe311-lab01@1.0.0
++-- express@5.3.0
++-- lodash@4.18.1
+`-- mysql2@3.27.0
+
+$ npx license-checker --summary
+├─ MIT: 69
+├─ ISC: 4
+├─ Apache-2.0: 2
+└─ BSD-3-Clause: 1
+
+$ node --check src/index.js && node --check src/config.js && node --check scripts/verify-spdx.js
+syntax: OK
+
+$ npm run verify-spdx
+OK   src/config.js: // SPDX-License-Identifier: Apache-2.0
+OK   src/index.js: // SPDX-License-Identifier: Apache-2.0
+OK   scripts/verify-spdx.js: // SPDX-License-Identifier: Apache-2.0
+All source files carry the SPDX Apache-2.0 header.
+
+$ grep -rn "SPDX-License-Identifier" src scripts
+src/config.js:1:// SPDX-License-Identifier: Apache-2.0
+src/index.js:1:// SPDX-License-Identifier: Apache-2.0
+scripts/verify-spdx.js:1:// SPDX-License-Identifier: Apache-2.0
+
+$ PORT=3101 node src/index.js &
+swe311-lab01 listening on http://127.0.0.1:3101
+
+$ curl http://127.0.0.1:3101/health
+{"status":"ok","project":"swe311-lab01"}
+
+$ curl http://127.0.0.1:3101/
+{"project":"SWE311 Lab Exercise 1.1","topic":"License Compliance Audit and SPDX Integration","license":"Apache-2.0","features":["Express HTTP server","Lodash utilities","MySQL2 database driver (lazy pool)"]}
+
+$ curl http://127.0.0.1:3101/db/health
+{"status":"not configured","detail":"Set DB_USER, DB_PASSWORD and DB_NAME to enable the database check."}
+HTTP 503
+
+Result: server runs without a database, as designed; the database check
+reports honestly that no database is configured.

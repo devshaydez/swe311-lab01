@@ -1,0 +1,21 @@
+SWE311 Lab Exercise 1.1 — License Compliance Audit and SPDX Integration
+Copyright 2026 Charles Anene
+
+This product includes software developed for the SWE311 Lab Exercise 1.1
+(License Compliance Audit and SPDX Integration).
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+Third-party dependencies (Express, Lodash, MySQL2 and their transitive
+dependencies) are not covered by the copyright notice above. They remain
+under their own respective licenses, as audited in LICENSE_AUDIT.md.

@@ -1,0 +1,421 @@
+{
+  "@types/node@26.6.12": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped"
+  },
+  "accepts@2.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jshttp/accepts"
+  },
+  "aws-ssl-profiles@1.1.2": {
+    "licenses": "MIT",
+    "publisher": "https://github.com/wellwelwel",
+    "repository": "https://github.com/mysqljs/aws-ssl-profiles"
+  },
+  "body-parser@2.4.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/expressjs/body-parser"
+  },
+  "bytes@3.1.2": {
+    "email": "tj@vision-media.ca",
+    "licenses": "MIT",
+    "publisher": "TJ Holowaychuk",
+    "repository": "https://github.com/visionmedia/bytes.js",
+    "url": "http://tjholowaychuk.com"
+  },
+  "call-bind-apply-helpers@1.0.2": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/ljharb/call-bind-apply-helpers"
+  },
+  "call-bound@1.0.4": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/ljharb/call-bound"
+  },
+  "content-disposition@2.0.1": {
+    "email": "doug@somethingdoug.com",
+    "licenses": "MIT",
+    "publisher": "Douglas Christopher Wilson",
+    "repository": "https://github.com/jshttp/content-disposition"
+  },
+  "content-type@2.1.0": {
+    "email": "doug@somethingdoug.com",
+    "licenses": "MIT",
+    "publisher": "Douglas Christopher Wilson",
+    "repository": "https://github.com/jshttp/content-type"
+  },
+  "cookie-signature@1.2.2": {
+    "email": "tj@learnboost.com",
+    "licenses": "MIT",
+    "publisher": "TJ Holowaychuk",
+    "repository": "https://github.com/visionmedia/node-cookie-signature"
+  },
+  "cookie@0.7.2": {
+    "email": "shtylman@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Roman Shtylman",
+    "repository": "https://github.com/jshttp/cookie"
+  },
+  "debug@4.4.3": {
+    "licenses": "MIT",
+    "publisher": "Josh Junon",
+    "repository": "https://github.com/debug-js/debug",
+    "url": "https://github.com/qix-"
+  },
+  "depd@2.0.0": {
+    "email": "doug@somethingdoug.com",
+    "licenses": "MIT",
+    "publisher": "Douglas Christopher Wilson",
+    "repository": "https://github.com/dougwilson/nodejs-depd"
+  },
+  "dunder-proto@1.0.1": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/es-shims/dunder-proto"
+  },
+  "ee-first@1.1.1": {
+    "email": "me@jongleberry.com",
+    "licenses": "MIT",
+    "publisher": "Jonathan Ong",
+    "repository": "https://github.com/jonathanong/ee-first",
+    "url": "http://jongleberry.com"
+  },
+  "encodeurl@2.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/pillarjs/encodeurl"
+  },
+  "es-define-property@1.0.1": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/ljharb/es-define-property"
+  },
+  "es-errors@1.3.0": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/ljharb/es-errors"
+  },
+  "es-object-atoms@1.1.2": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/ljharb/es-object-atoms"
+  },
+  "escape-html@1.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/component/escape-html"
+  },
+  "etag@1.8.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jshttp/etag"
+  },
+  "express@5.3.0": {
+    "email": "tj@vision-media.ca",
+    "licenses": "MIT",
+    "publisher": "TJ Holowaychuk",
+    "repository": "https://github.com/expressjs/express"
+  },
+  "finalhandler@2.1.1": {
+    "email": "doug@somethingdoug.com",
+    "licenses": "MIT",
+    "publisher": "Douglas Christopher Wilson",
+    "repository": "https://github.com/pillarjs/finalhandler"
+  },
+  "forwarded@0.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jshttp/forwarded"
+  },
+  "fresh@2.0.0": {
+    "email": "tj@vision-media.ca",
+    "licenses": "MIT",
+    "publisher": "TJ Holowaychuk",
+    "repository": "https://github.com/jshttp/fresh",
+    "url": "http://tjholowaychuk.com"
+  },
+  "function-bind@1.1.2": {
+    "email": "raynos2@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Raynos",
+    "repository": "https://github.com/Raynos/function-bind"
+  },
+  "generate-function@2.3.1": {
+    "licenses": "MIT",
+    "publisher": "Mathias Buus",
+    "repository": "https://github.com/mafintosh/generate-function"
+  },
+  "get-intrinsic@1.3.0": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/ljharb/get-intrinsic"
+  },
+  "get-proto@1.0.1": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/ljharb/get-proto"
+  },
+  "gopd@1.2.0": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/ljharb/gopd"
+  },
+  "has-symbols@1.1.0": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/inspect-js/has-symbols",
+    "url": "http://ljharb.codes"
+  },
+  "hasown@2.0.4": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/inspect-js/hasOwn"
+  },
+  "http-errors@2.0.1": {
+    "email": "me@jongleberry.com",
+    "licenses": "MIT",
+    "publisher": "Jonathan Ong",
+    "repository": "https://github.com/jshttp/http-errors",
+    "url": "http://jongleberry.com"
+  },
+  "iconv-lite@0.7.3": {
+    "email": "ashtuchkin@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Alexander Shtuchkin",
+    "repository": "https://github.com/pillarjs/iconv-lite"
+  },
+  "inherits@2.0.4": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/inherits"
+  },
+  "ipaddr.js@1.9.1": {
+    "email": "whitequark@whitequark.org",
+    "licenses": "MIT",
+    "publisher": "whitequark",
+    "repository": "https://github.com/whitequark/ipaddr.js"
+  },
+  "is-promise@4.0.0": {
+    "licenses": "MIT",
+    "publisher": "ForbesLindesay",
+    "repository": "https://github.com/then/is-promise"
+  },
+  "is-property@1.0.2": {
+    "licenses": "MIT",
+    "publisher": "Mikola Lysenko",
+    "repository": "https://github.com/mikolalysenko/is-property"
+  },
+  "lodash@4.18.1": {
+    "email": "john.david.dalton@gmail.com",
+    "licenses": "MIT",
+    "publisher": "John-David Dalton",
+    "repository": "https://github.com/lodash/lodash"
+  },
+  "long@5.3.2": {
+    "email": "dcode@dcode.io",
+    "licenses": "Apache-2.0",
+    "publisher": "Daniel Wirtz",
+    "repository": "https://github.com/dcodeIO/long.js"
+  },
+  "lru.min@1.1.5": {
+    "licenses": "MIT",
+    "publisher": "https://github.com/wellwelwel",
+    "repository": "https://github.com/wellwelwel/lru.min"
+  },
+  "math-intrinsics@1.1.0": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/es-shims/math-intrinsics"
+  },
+  "media-typer@1.1.1": {
+    "email": "doug@somethingdoug.com",
+    "licenses": "MIT",
+    "publisher": "Douglas Christopher Wilson",
+    "repository": "https://github.com/jshttp/media-typer"
+  },
+  "merge-descriptors@2.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/merge-descriptors"
+  },
+  "mime-db@1.54.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jshttp/mime-db"
+  },
+  "mime-types@3.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jshttp/mime-types"
+  },
+  "ms@2.1.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vercel/ms"
+  },
+  "mysql2@3.27.0": {
+    "email": "andrey.sidorov@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Andrey Sidorov",
+    "repository": "https://github.com/sidorares/node-mysql2"
+  },
+  "negotiator@1.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jshttp/negotiator"
+  },
+  "object-inspect@1.14.0": {
+    "email": "mail@substack.net",
+    "licenses": "MIT",
+    "publisher": "James Halliday",
+    "repository": "https://github.com/inspect-js/object-inspect",
+    "url": "http://substack.net"
+  },
+  "on-finished@2.4.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jshttp/on-finished"
+  },
+  "once@1.4.0": {
+    "email": "i@izs.me",
+    "licenses": "ISC",
+    "publisher": "Isaac Z. Schlueter",
+    "repository": "https://github.com/isaacs/once",
+    "url": "http://blog.izs.me/"
+  },
+  "parseurl@1.3.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/pillarjs/parseurl"
+  },
+  "path-to-regexp@8.4.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/pillarjs/path-to-regexp"
+  },
+  "proxy-addr@2.0.8": {
+    "email": "doug@somethingdoug.com",
+    "licenses": "MIT",
+    "publisher": "Douglas Christopher Wilson",
+    "repository": "https://github.com/jshttp/proxy-addr"
+  },
+  "qs@6.17.2": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/ljharb/qs"
+  },
+  "range-parser@1.3.0": {
+    "email": "tj@vision-media.ca",
+    "licenses": "MIT",
+    "publisher": "TJ Holowaychuk",
+    "repository": "https://github.com/jshttp/range-parser",
+    "url": "http://tjholowaychuk.com"
+  },
+  "raw-body@3.0.2": {
+    "email": "me@jongleberry.com",
+    "licenses": "MIT",
+    "publisher": "Jonathan Ong",
+    "repository": "https://github.com/stream-utils/raw-body",
+    "url": "http://jongleberry.com"
+  },
+  "router@2.3.0": {
+    "email": "doug@somethingdoug.com",
+    "licenses": "MIT",
+    "publisher": "Douglas Christopher Wilson",
+    "repository": "https://github.com/pillarjs/router"
+  },
+  "safer-buffer@2.1.2": {
+    "email": "chalkerx@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Nikita Skovoroda",
+    "repository": "https://github.com/ChALkeR/safer-buffer",
+    "url": "https://github.com/ChALkeR"
+  },
+  "send@1.2.1": {
+    "email": "tj@vision-media.ca",
+    "licenses": "MIT",
+    "publisher": "TJ Holowaychuk",
+    "repository": "https://github.com/pillarjs/send"
+  },
+  "serve-static@2.2.1": {
+    "email": "doug@somethingdoug.com",
+    "licenses": "MIT",
+    "publisher": "Douglas Christopher Wilson",
+    "repository": "https://github.com/expressjs/serve-static"
+  },
+  "setprototypeof@1.2.0": {
+    "licenses": "ISC",
+    "publisher": "Wes Todd",
+    "repository": "https://github.com/wesleytodd/setprototypeof"
+  },
+  "side-channel-list@1.0.1": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/ljharb/side-channel-list"
+  },
+  "side-channel-map@1.0.1": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/ljharb/side-channel-map"
+  },
+  "side-channel-weakmap@1.0.2": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/ljharb/side-channel-weakmap"
+  },
+  "side-channel@1.1.1": {
+    "email": "ljharb@gmail.com",
+    "licenses": "MIT",
+    "publisher": "Jordan Harband",
+    "repository": "https://github.com/ljharb/side-channel"
+  },
+  "sql-escaper@1.10.5": {
+    "licenses": "MIT",
+    "publisher": "https://github.com/mysqljs",
+    "repository": "https://github.com/mysqljs/sql-escaper"
+  },
+  "statuses@2.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jshttp/statuses"
+  },
+  "swe311-lab01@1.0.0": {
+    "licenses": "Apache-2.0",
+    "noticeFile": "/home/hatch/workspace/swe311-lab01/NOTICE",
+    "publisher": "Charles Anene"
+  },
+  "toidentifier@1.0.1": {
+    "email": "doug@somethingdoug.com",
+    "licenses": "MIT",
+    "publisher": "Douglas Christopher Wilson",
+    "repository": "https://github.com/component/toidentifier"
+  },
+  "type-is@2.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jshttp/type-is"
+  },
+  "undici-types@8.9.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/nodejs/undici"
+  },
+  "unpipe@1.0.0": {
+    "email": "doug@somethingdoug.com",
+    "licenses": "MIT",
+    "publisher": "Douglas Christopher Wilson",
+    "repository": "https://github.com/stream-utils/unpipe"
+  },
+  "vary@1.1.2": {
+    "email": "doug@somethingdoug.com",
+    "licenses": "MIT",
+    "publisher": "Douglas Christopher Wilson",
+    "repository": "https://github.com/jshttp/vary"
+  },
+  "wrappy@1.0.2": {
+    "email": "i@izs.me",
+    "licenses": "ISC",
+    "publisher": "Isaac Z. Schlueter",
+    "repository": "https://github.com/npm/wrappy",
+    "url": "http://blog.izs.me/"
+  }
+}
