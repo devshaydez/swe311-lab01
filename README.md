@@ -1,111 +1,77 @@
 # SWE311 Lab Exercise 1.1
 
-**License Compliance Audit and SPDX Integration**
+License Compliance Audit and SPDX Integration.
 
-A small Node.js project built with Express, Lodash and MySQL2, audited for
-open-source license compliance and released under the Apache License 2.0.
+This is a small Node.js project that uses Express, Lodash and MySQL2.
+The licenses of all installed packages were checked with
+`license-checker`, and SPDX license headers were added to the source
+files. The full report is in [LICENSE_AUDIT.md](LICENSE_AUDIT.md).
 
-I installed three packages and npm brought in 75. So instead of only
-checking the licenses I picked myself, I audited the full tree that
-would actually ship. Short version: everything in it is permissive, a
-proprietary product could use this stack, and the one thing to keep out
-of it is an AGPL library added without thinking. The full reasoning is
-in [LICENSE_AUDIT.md](LICENSE_AUDIT.md).
+## Installation
 
-## Audit at a glance
-
-```text
-Direct dependencies        3    express, lodash, mysql2 (all MIT)
-Packages installed        75    what npm actually brought in
-Audit entries             76    75 packages + this project itself
-MIT                       69
-ISC                        4    inherits, once, setprototypeof, wrappy
-Apache-2.0                 2    long (via mysql2) + this project
-BSD-3-Clause               1    qs (via express)
-Copyleft found             0    no GPL, LGPL, AGPL, MPL or EPL
-Verdict                    OK for a proprietary product, with notices kept
+```bash
+npm install
 ```
 
-## How the audit flows
+## Run
 
-```text
-npm install express lodash mysql2
-        |
-        v
-75 packages in node_modules (3 direct + 72 transitive)
-        |
-        v
-npx license-checker --summary   -->   docs/license-checker-summary.txt
-npx license-checker --json      -->   docs/license-checker.json
-        |
-        v
-Analysis, AGPL scenario and compatibility matrix in LICENSE_AUDIT.md
+```bash
+npm start
+```
+
+The server starts on port 3000 by default. The port can be changed with
+the `PORT` environment variable. A database is not required to start the
+server. To enable the database check, set `DB_HOST`, `DB_PORT`,
+`DB_USER`, `DB_PASSWORD` and `DB_NAME`.
+
+Routes:
+
+- `GET /` returns basic information about the project.
+- `GET /health` returns the server status.
+- `GET /db/health` checks the database connection.
+
+## License check
+
+```bash
+npx license-checker --summary
+```
+
+This can also be run with:
+
+```bash
+npm run license-check
+```
+
+## Verify SPDX headers
+
+```bash
+npm run verify-spdx
 ```
 
 ## Project structure
 
 ```text
 swe311-lab01/
-├── src/
-│   ├── index.js              Express server (health and info routes)
-│   └── config.js             Environment-based configuration
-├── scripts/
-│   └── verify-spdx.js        Checks SPDX headers on every source file
+├── LICENSE
+├── LICENSE_AUDIT.md
+├── NOTICE
+├── README.md
 ├── docs/
 │   ├── license-checker-summary.txt
-│   ├── license-checker.json  Full dependency license evidence
-│   └── verification.txt      Recorded verification output
-├── LICENSE                   Apache License 2.0 (full text)
-├── LICENSE_AUDIT.md          License compliance audit report
-├── NOTICE                    Project attribution notice
+│   ├── license-checker.json
+│   └── verification.txt
 ├── package.json
-└── package-lock.json
+├── package-lock.json
+├── scripts/
+│   └── verify-spdx.js
+└── src/
+    ├── config.js
+    └── index.js
 ```
-
-## Run
-
-```bash
-npm install
-npm start
-```
-
-Then open <http://127.0.0.1:3000/health>. The server starts without a
-database; the MySQL2 pool is created lazily and only used by `/db/health`
-when `DB_HOST`, `DB_USER`, `DB_PASSWORD` and `DB_NAME` are set.
-
-## License audit
-
-```bash
-npx license-checker --summary
-# or
-npm run license-check
-```
-
-## Verify SPDX headers
-
-Every source file begins with:
-
-```js
-// SPDX-License-Identifier: Apache-2.0
-```
-
-Check them all with:
-
-```bash
-npm run verify-spdx
-```
-
-## Notes from building it
-
-- The server starts without a database on purpose. The MySQL2 pool is
-  created lazily, and `/db/health` says "not configured" until real
-  credentials are set, rather than pretending to be connected.
-- The audit count is 76, not 75, because `license-checker` counts this
-  project in its own report. That confused me for a minute too.
-- `npm run verify-spdx` fails if any source file loses its SPDX header,
-  so the headers cannot quietly rot as files are added.
 
 ## License
 
-Apache-2.0. See [LICENSE](LICENSE), [NOTICE](NOTICE) and the full audit in
+This project is licensed under the Apache License, Version 2.0. See the
+[LICENSE](LICENSE) file for the full text and the [NOTICE](NOTICE) file
+for attribution. The dependencies keep their own licenses, as listed in
 [LICENSE_AUDIT.md](LICENSE_AUDIT.md).

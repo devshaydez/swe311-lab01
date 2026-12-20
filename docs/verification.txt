@@ -1,4 +1,4 @@
-SWE311 Lab Exercise 1.1 — verification evidence
+SWE311 Lab Exercise 1.1 - verification evidence
 Date: 2026-12-20
 Node: v24.22.1   npm: 10.9.4
 
@@ -44,5 +44,5 @@ $ curl http://127.0.0.1:3101/db/health
 {"status":"not configured","detail":"Set DB_USER, DB_PASSWORD and DB_NAME to enable the database check."}
 HTTP 503
 
-Result: server runs without a database, as designed; the database check
-reports honestly that no database is configured.
+Result: the server runs without a database, and the database check
+returns 503 because no database is configured.

@@ -2,11 +2,7 @@
 
 "use strict";
 
-/**
- * Runtime configuration, read from environment variables.
- * No credentials are hard-coded. Empty database values are deliberate:
- * the server should still start, and /db/health reports the real state.
- */
+// Configuration is read from environment variables.
 const config = {
   port: Number(process.env.PORT) || 3000,
   database: {

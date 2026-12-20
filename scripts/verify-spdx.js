@@ -5,8 +5,7 @@
 const fs = require("fs");
 const path = require("path");
 
-// Exact first-line match on purpose: tools read this header, so
-// "close enough" would defeat the point of having it.
+// The first line of each source file must match this header exactly.
 const HEADER = "// SPDX-License-Identifier: Apache-2.0";
 const roots = ["src", "scripts"];
 let failed = false;

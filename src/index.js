@@ -12,10 +12,7 @@ app.use(express.json());
 
 let pool = null;
 
-/**
- * Create the MySQL connection pool lazily, only when a route needs it.
- * This lets the server (and the health check) start without a database.
- */
+// Create the MySQL connection pool when it is first needed.
 function getPool() {
   if (!pool) {
     pool = mysql.createPool({
@@ -51,7 +48,6 @@ app.get("/", (req, res) => {
 });
 
 app.get("/db/health", async (req, res) => {
-  // Be honest when no database is configured instead of faking a pass.
   if (!config.database.user || !config.database.database) {
     return res.status(503).json({
       status: "not configured",
